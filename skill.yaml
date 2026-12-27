@@ -1,0 +1,5 @@
+name: "paper_generation"
+title: "论文生成"
+description: "按用户要求生成高质量论文，论点有据、数据不编造、参考文献逐条真实可验证时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
